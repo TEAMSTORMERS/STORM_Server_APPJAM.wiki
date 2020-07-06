@@ -69,7 +69,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "프로젝트 생성 실패"
+  "message": "프로젝트 정보 출력 실패"
 }
 ```
 
