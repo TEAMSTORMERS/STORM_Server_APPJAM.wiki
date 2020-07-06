@@ -70,7 +70,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "프로젝트 생성 실패"
+  "message": "프로젝트 참여자 목록 출력 실패"
 }
 ```
 
