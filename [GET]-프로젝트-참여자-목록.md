@@ -32,7 +32,7 @@
 {
   "status": 200,
   "success": true,
-  "message": "프로젝트 정보 출력 성공",
+  "message": "프로젝트 참여자 목록 출력 성공",
   "project_participants_list": [
     {
        "project_participant_img" : "",
