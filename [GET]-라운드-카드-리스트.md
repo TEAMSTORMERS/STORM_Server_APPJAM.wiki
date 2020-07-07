@@ -40,28 +40,35 @@
     "status": 200,
     "success": true,
     "message": "해당 라운드 카드 리스트 정보들을 불러오는데에 성공했습니다.",
-    "data": [
-        {
+    "data": {
+        "project_name": "프로젝트 명",
+        "round_number": 3,
+        "round_purpose": "라운드 목표",
+        "round_time": "10:00",
+        "card_list": [
+          {
             "card_idx": 0,
             "card_img": "http://~"
-        },
-        {
+          },
+          {
             "card_idx": 1,
             "card_img": "http://~"
-        },
-        {
+          },
+          {
             "card_idx": 2,
             "card_img": "http://~"
-        },
-        {
+          },
+          {
             "card_idx": 3,
             "card_img": "http://~"
-        },
-        {
+          },
+          {
             "card_idx": 4,
             "card_img": "http://~"
-        }
-    ]
+          }
+      ]
+}
+
 }
 ```
 
