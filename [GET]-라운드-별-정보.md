@@ -42,28 +42,39 @@
             "round_number": 1,
             "round_purpose": "이번 라운드 목표는 ~에요!",
             "round_time": "10:00",
-            "round_participant": {
-                "user_name": "조충범",
-                "user_img": "http://~"
-            }
+            "round_participant": [
+               { 
+                  "user_name": "조충범",
+                  "user_img": "http://~"
+               },
+               { 
+                  "user_name": "세영",
+                  "user_img": "http://~"
+               },
+               { 
+                  "user_name": "현지",
+                  "user_img": "http://~"
+               }
+            ]
         },
         {
             "round_number": 2,
             "round_purpose": "이번 라운드 목표는 ~에요!",
             "round_time": "15:00",
-            "round_participant": {
-                "user_name": "세영",
-                "user_img": "http://~"
-            }
-        },
-        {
-            "round_number": 3,
-            "round_purpose": "이번 라운드 목표는 ~에요!",
-            "round_time": "5:00",
-            "round_participant": {
-                "user_name": "현지",
-                "user_img": "http://~"
-            }
+            "round_participant": [
+               { 
+                  "user_name": "조충범2",
+                  "user_img": "http://~"
+               },
+               { 
+                  "user_name": "세영2",
+                  "user_img": "http://~"
+               },
+               { 
+                  "user_name": "현지2",
+                  "user_img": "http://~"
+               }
+            ]
         }
     ]
 }
