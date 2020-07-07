@@ -50,16 +50,16 @@
   "status": 200,
   "success": true,
   "message": "프로젝트 생성 성공",
-  "data" :[
-      {
-          "project_code" : "Xlwk25sdjwpsPsJ"
+  "data" :{
+          "project_code" : "Xlwk25sdjwpsPsJ",
+          "project_idx" : 0
       }
-   ]
+   
 }
 ```
 
 - project_code: 프로젝트 참여 코드
-
+- project_idx: 프로젝트 인덱스
 **ㅤ**
 
 < Fail >
