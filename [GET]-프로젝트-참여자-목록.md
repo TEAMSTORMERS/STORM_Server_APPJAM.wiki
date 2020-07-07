@@ -35,12 +35,12 @@
   "message": "프로젝트 참여자 목록 출력 성공",
   "project_participants_list": [
     {
-       "user_name" : "",
-       "user_img" : ""
+       "user_name" : "조충범",
+       "user_img" : "http://~"
     },
     {
-       "user_name" : "",
-       "user_img" : ""
+       "user_name" : "장세영",
+       "user_img" : "http://~"
     }
   ]
 }
