@@ -35,12 +35,12 @@
   "message": "프로젝트 참여자 목록 출력 성공",
   "project_participants_list": [
     {
-       "project_participant_img" : "",
-       "project_participant_name" : ""
+       "user_name" : "",
+       "user_img" : ""
     },
     {
-       "project_participant_img" : "",
-       "project_participant_name" : ""
+       "user_name" : "",
+       "user_img" : ""
     }
   ]
 }
