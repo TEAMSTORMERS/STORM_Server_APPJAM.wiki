@@ -47,8 +47,8 @@
 ```
 
 - project_participants_list : 프로젝트 참여자들 목록
-- project_participant_img : 프로젝트 참여자의 프로필 이미지
-- project_participant_name : 프로젝트 참여자의 이름
+- user_name : 프로젝트 참여자의 이름
+- user_img : 프로젝트 참여자의 프로필 이미지
 
 **ㅤ**
 
