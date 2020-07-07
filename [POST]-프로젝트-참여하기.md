@@ -62,7 +62,7 @@
 
 ```javascript
 {
-  "status": ★400,
+  "status": 202,
   "success": false,
   "message": "이미 프로젝트가 진행중입니다."
 }
