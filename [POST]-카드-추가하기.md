@@ -25,12 +25,14 @@
 {
    "user_idx": 0,
    "project_idx": 1,
+   "round_idx": 0,
    "card_img": "5Sbcxbm~~클라가 보내주는 이미지 어떻게 처리하는지 일단 보류"
 }
 ```
 - user_idx: 유저 인덱스
 - project_idx: 프로젝트 인덱스
 - card_img: 클라에서 보내준 이미지 디비에 저장.
+- round_idx: 0
 
 
 
