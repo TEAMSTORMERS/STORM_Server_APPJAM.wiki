@@ -71,7 +71,11 @@
 
 }
 ```
-
+- project_name: 프로젝트 명
+- round_number: 해당 라운드
+- round_purpose: 라운드 목표
+- round_time: 라운드 소요 시간
+- card_list: 라운드 카드 리스트
 - card_idx: 카드 인덱스
 - card_img: 카드 이미지
 
