@@ -2,7 +2,7 @@
 
 | 메소드 |            경로             | 설명 |
 | :----: | :-------------------------: | :--: |
-|  GET   | .../:project_idx/:round_idx | 라운드 참여 목록 받아오기 |
+|  GET   | .../:round_idx | 라운드 참여 목록 받아오기 |
 
 
 
@@ -20,7 +20,6 @@
 
 | key          | 설명                 | 타입 | 비고     |
 | ------------ | -------------------- | ---- | -------- |
-| :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 | :round_idx | 해당 라운드 인덱스 | INT  | NOT NULL |
 
 
@@ -34,6 +33,20 @@
   "status": 200,
   "success": true,
   "message": "라운드 참여자 목록 출력 성공"
+"rount_participants_list": [
+     {
+         "user_name": "조충범"
+         "user_img": "http://~"
+     },
+    {
+         "user_name": "조충범"
+         "user_img": "http://~"
+     },
+    {
+         "user_name": "조충범"
+         "user_img": "http://~"
+     }
+  ]
 }
 ```
 
