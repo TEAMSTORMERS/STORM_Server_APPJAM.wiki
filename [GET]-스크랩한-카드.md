@@ -62,17 +62,38 @@
                 {
                 "card_idx": 5,
                 "card_img": "http://~"
-               },
+               }
             ]
         },
-        
+        {
+            "project_name": "프로젝트 제목2",
+            "scrap_count": 4,
+            "card_item": [
+               {
+                "card_idx": 6,
+                "card_img": "http://~"
+               },
+               {
+                "card_idx": 7,
+                "card_img": "http://~"
+               },
+               {
+                "card_idx": 8,
+                "card_img": "http://~"
+               },
+               {
+                "card_idx": 9,
+                "card_img": "http://~"
+               }
+            ]
+        }
     ]
 }
 ```
 
 + project_name: 프로젝트 제목
 + scrap_count: 해당 프로젝트에서 스크랩한 갯수
-+  card_item: 스크랩한 카드 리스트
++ card_item: 스크랩한 카드 리스트
 
 #### ㅤ
 
