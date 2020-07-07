@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                    | 설명                         |
 | ------ | ----------------------- | ---------------------------- |
-| POST   | .../:user_idx/:card_idx | 해당 카드에 메모를 추가한다. |
+| POST   | .../... | 해당 카드에 메모를 추가한다. |
 
 
 
@@ -17,32 +17,23 @@
 ```
 
 
-
-### Request Query
-
-| key       | 설명        | 타입 | 비고     |
-| --------- | ----------- | ---- | -------- |
-| :user_idx | 유저 인덱스 | INT  | NOT NULL |
-| :card_idx | 카드 인덱스 | INT  | NOT NULL |
-
-
-
 ### Request Body
-
 ```
 {
-   "memo_content": "이 카드의 메모를 ~로 입력합니다."
+ "user_idx": STRING,
+ "card_idx": STRING,
+ "memo_content" : STRING
 }
 ```
+데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
+user_idx : 사용자 인덱스
+card_idx : 호스트 한 마디
+memo_content : 메모 내용
 
 
 
 
-
-## Response
-
-
-
+### Response
 ### < Success >
 
 ```json
@@ -53,9 +44,6 @@
 }
 ```
 
-
-
-#### ㅤ
 
 ### < Fail >
 
@@ -69,9 +57,3 @@
     "message": "카드 메모 입력에 실패했습니다."
 }
 ```
-
-
-
-### ㅤ
-
-### ㅤ
