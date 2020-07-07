@@ -32,6 +32,7 @@
   "message": "참여한 프로젝트의 리스트 조회 성공",
   "data" :[
       {
+        "project_idx": 0
      	"project_name": "유리병과 베개의 공통점",
       	"project_card": [
             "http://~",
@@ -41,6 +42,7 @@
       	]
       },
       {
+        "project_idx": 1
      	"project_name": "두 번째 프로젝트 이름",
       	"project_card": [
             "http://~",
