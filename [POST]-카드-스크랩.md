@@ -4,27 +4,7 @@
 
 | 메소드 | 경로                    | 설명                    |
 | ------ | ----------------------- | ----------------------- |
-| POST   | .../:user_idx/:card_idx | 해당 카드를 스크랩한다. |
-
-
-
-### Request Header
-
-```
-{
-    "Content-Type": "application/json"
-}
-```
-
-
-
-### Request Query
-
-| key       | 설명        | 타입 | 비고     |
-| --------- | ----------- | ---- | -------- |
-| :user_idx | 유저 인덱스 | INT  | NOT NULL |
-| :card_idx | 카드 인덱스 | INT  | NOT NULL |
-
+| POST   | .../... | 해당 카드를 스크랩한다. |
 
 
 
@@ -40,10 +20,15 @@
     "status": 200,
     "success": true,
     "message": "해당 카드를 스크랩하였습니다.",
+    "data": {
+           "user_idx": 0,
+           "card_idx": 1
+        }
 }
 ```
 
-
+- user_idx: 유저 인덱스
+- card_idx: 카드 인덱스
 
 #### ㅤ
 
