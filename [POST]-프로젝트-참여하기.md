@@ -45,10 +45,12 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "프로젝트 참여 성공",
-  "project_idx" : 1
+    "status": 200,
+    "success": true,
+    "message": "프로젝트 참여 성공",
+    "data": {
+        "project_idx": 1
+    }
 }
 ```
 
