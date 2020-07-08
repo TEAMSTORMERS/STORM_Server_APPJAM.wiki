@@ -47,14 +47,13 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "프로젝트 생성 성공",
-  "data" :{
-          "project_code" : "Xlwk25sdjwpsPsJ",
-          "project_idx" : 0
-      }
-   
+    "status": 200,
+    "success": true,
+    "message": "프로젝트 생성 성공",
+    "data": {
+        "project_code": "6nw59mf0yt2",
+        "project_idx": 1
+    }
 }
 ```
 
