@@ -30,16 +30,16 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "프로젝트 정보 출력 성공",
-  "data" : {
-          "project_idx" : 1,
-          "project_name" : "프로젝트 이름",
-          "project_comment" : "호스트 한 마디",
-          "project_code" : "Xlwk25sdjwpsPsJ"
-       }
-   
+    "status": 200,
+    "success": true,
+    "data": [
+        {
+            "project_idx": 15,
+            "project_name": "스톰의 우당탕탕 프로젝트!",
+            "project_comment": "반가워요~!",
+            "project_code": "qsftr6kbpxn"
+        }
+    ]
 }
 ```
 
