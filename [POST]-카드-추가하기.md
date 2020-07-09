@@ -46,7 +46,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "카드 추가하기를 성공했습니다.",
+    "message": "카드 추가 성공",
     
 }
 ```
@@ -64,7 +64,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "카드 추가하기를 실패했습니다."
+    "message": "카드 추가 실패"
 }
 ```
 
