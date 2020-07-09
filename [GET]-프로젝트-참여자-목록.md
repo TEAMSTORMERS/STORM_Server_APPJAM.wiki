@@ -33,16 +33,16 @@
   "status": 200,
   "success": true,
   "message": "프로젝트 참여자 목록 출력 성공",
-  "project_participants_list": [
-    {
-       "user_name" : "조충범",
-       "user_img" : "http://~"
-    },
-    {
-       "user_name" : "장세영",
-       "user_img" : "http://~"
-    }
-  ]
+  "data": [
+        {
+            "user_name": "7",
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/image/origin/1594207456158.png"
+        },
+        {
+            "user_name": "5",
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/image/1594207180845.png"
+        }
+    ]
 }
 ```
 
