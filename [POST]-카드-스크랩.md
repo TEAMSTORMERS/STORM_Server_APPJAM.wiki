@@ -8,6 +8,19 @@
 
 
 
+### Request Body
+
+```javascript
+{
+  "card_idx": INT,
+  "user_idx": INT
+}
+```
+
+* 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
+* card_idx : 카드 인덱스
+* user_idx : 사용자 인덱스
+
 
 ## Response
 
@@ -19,7 +32,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "해당 카드를 스크랩하였습니다.",
+    "message": "카드 스크랩 성공",
     "data": {
            "user_idx": 0,
            "card_idx": 1
@@ -41,10 +54,9 @@
 {
     "status": 400,
     "success": false,
-    "message": "해당 카드 스크랩 하는데에 실패했습니다."
+    "message": "카드 스크랩 실패"
 }
 ```
-
 
 
 ### ㅤ
