@@ -39,22 +39,25 @@
 {
     "status": 200,
     "success": true,
-    "message": "카드 메모 입력이 성공적으로 이루어졌습니다.",
-    "data": {
-        "card_idx": 0,
-        "card_img": "http://~",
-        "user_img": "http://~",
-        "scrap_flag": 0,
-        "memo_content": "카드에 입력된 메모는 ~입니다."
-    }
+    "message": "카드 상세 정보 조회 성공",
+    "data": [
+        {
+            "card_idx": 1,
+            "card_img": "http://~",
+            "card_txt": null,
+            "memo_content": null,
+            "user_img": "http://~",
+            "scrap_flag": 0
+        }
+    ]
 }
 ```
-
 - card_idx: 카드 인덱스
-- card_img: 카드 이미지
-- user_img: 카드를 생성한 유저 이미지
-- scrap_flag: 스크랩이 되어 있으면 1, 되어있지 않다면 0 값을 보내준다.
+- card_img: 카드 이미지(텍스트가 있으면 이미지는 null)
+- card_txt: 카드 텍스트(이미지가 있으면 텍스트는 null)
 - memo_content: 메모 내용
+- user_img: 카드를 작성한 유저 이미지
+- scrap_flag: 스크랩이 되어 있으면 1, 되어있지 않다면 0 값을 보내준다.
 
 #### ㅤ
 
@@ -67,7 +70,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "카드 상세정보를 조회하는데에 실패했습니다."
+    "message": "카드 상세 정보 조회 실패"
 }
 ```
 
