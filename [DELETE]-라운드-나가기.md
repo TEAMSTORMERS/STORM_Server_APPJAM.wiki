@@ -4,8 +4,16 @@
 
 | 메소드 | 경로                     | 설명                                     |
 | ------ | ------------------------ | ---------------------------------------- |
-| DELETE | .../:user_idx/:round_idx | 유저가 라운드에 참여하고 있는 정보 삭제. |
+| DELETE | round/leave | 유저가 라운드에 참여하고 있는 정보 삭제. |
 
+
+Request Body
+{
+   "user_idx" : INT,
+   "round_idx ": INT
+}
+user_idx: 유저 인덱스
+round_idx : 라운드 인덱스
 
 
 ### Request Header
