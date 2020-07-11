@@ -2,7 +2,7 @@
 
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
-| DELETE | .../project/:user_idx/:project_idx | 프로젝트 대기 화면에서 나가면 프로젝트 참여 명단에서 해당 유저 삭제하기 |
+| DELETE | /project/:user_idx/:project_idx | 프로젝트 대기 화면에서 나가면 프로젝트 참여 명단에서 해당 유저 삭제하기 |
 
 
 
