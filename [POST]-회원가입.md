@@ -43,10 +43,11 @@
 {
   "status": 200,
   "success": true,
-  "message": "회원가입 성공"
+  "message": "회원가입 성공",
+  "data": 35
 }
 ```
-
+data : user_idx
 
 
 < Fail >
