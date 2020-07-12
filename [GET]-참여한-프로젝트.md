@@ -30,34 +30,27 @@
   "status": 200,
   "success": true,
   "message": "참여한 프로젝트의 리스트 조회 성공",
-  "data" :[
-      {
-        "project_idx": 0,
-     	"project_name": "유리병과 베개의 공통점",
-      	"project_card": [
-            "http://~",
-            "http://~",
-            "http://~",
-            "http://~"
-      	]
-      },
-      {
-        "project_idx": 1,
-     	"project_name": "두 번째 프로젝트 이름",
-      	"project_card": [
-            "http://~",
-            "http://~",
-            "http://~",
-            "http://~"
-      	]
-      }
-   ]
+   "data": [
+        {
+            "idx": 17,
+            "name": "스톰의 우당탕탕 프로젝트!",
+            "card": [
+                {
+                    "card_img": "",
+                    "card_txt": "아랄아만아라안만"
+                },
+                {
+                    "card_img": "https://~",
+                    "card_txt": ""
+                }
+            ]
+        }
+    ]
 }
 ```
-
-- project_idx: 프로젝트 인덱스
-- project_name: 프로젝트 이름
-- project_card: 해당 프로젝트의 모든 카드가 저장된 위치(링크) // 개수는 프로젝트마다 다름
+- idx: 프로젝트 인덱스(project_idx)
+- name: 프로젝트 이름(project_name)
+- card: 해당 프로젝트의 카드 내용(img 또는 txt)
 
 **ㅤ**
 
