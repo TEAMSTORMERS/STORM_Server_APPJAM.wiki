@@ -47,24 +47,24 @@
         "round_time": "10:00",
         "card_list": [
           {
-            "card_idx": 0,
-            "card_img": "http://~"
-          },
-          {
             "card_idx": 1,
-            "card_img": "http://~"
+            "card_img": "http://~",
+            "card_txt": ""
           },
           {
             "card_idx": 2,
-            "card_img": "http://~"
+            "card_img": "http://~",
+            "card_txt": ""
           },
           {
             "card_idx": 3,
-            "card_img": "http://~"
+            "card_img": ""
+            "card_txt": "텍스트가 있으면"
           },
           {
             "card_idx": 4,
-            "card_img": "http://~"
+            "card_img": ""
+            "card_txt": "이미지가 없지!"
           }
       ]
 }
@@ -78,6 +78,7 @@
 - card_list: 라운드 카드 리스트
 - card_idx: 카드 인덱스
 - card_img: 카드 이미지
+- card_txt: 카드 텍스트
 
 #### ㅤ
 
