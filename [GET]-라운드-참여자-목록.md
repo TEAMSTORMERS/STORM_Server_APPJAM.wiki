@@ -33,7 +33,7 @@
   "status": 200,
   "success": true,
   "message": "라운드 참여자 목록 출력 성공"
-  "rount_participants_list": [
+  "data": [
      {
          "user_name": "조충범"
          "user_img": "http://~"
