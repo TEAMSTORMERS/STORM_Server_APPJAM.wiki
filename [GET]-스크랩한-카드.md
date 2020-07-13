@@ -45,23 +45,28 @@
             "card_item": [
                {
                 "card_idx": 1,
-                "card_img": "http://~"
+                "card_img": "http://~",
+                "card_txt": ""
                },
                {
                 "card_idx": 2,
-                "card_img": "http://~"
+                "card_img": "http://~",
+                "card_txt": ""
                },
                {
                 "card_idx": 3,
-                "card_img": "http://~"
+                "card_img": "http://~",
+                "card_txt": ""
                },
                {
                 "card_idx": 4,
-                "card_img": "http://~"
+                "card_img": "",
+                "card_txt": "텍스트가 있으면"
                },
                 {
                 "card_idx": 5,
-                "card_img": "http://~"
+                "card_img": "",
+                "card_txt": "이미지가 없지!"
                }
             ]
         },
@@ -71,26 +76,29 @@
             "card_item": [
                {
                 "card_idx": 6,
-                "card_img": "http://~"
+                "card_img": "http://~",
+                "card_txt": ""
                },
                {
                 "card_idx": 7,
-                "card_img": "http://~"
+                "card_img": "http://~",
+                "card_txt": ""
                },
                {
                 "card_idx": 8,
-                "card_img": "http://~"
+                "card_img": "http://~",
+                "card_txt": ""
                },
                {
                 "card_idx": 9,
-                "card_img": "http://~"
+                "card_img": "http://~",
+                "card_txt": ""
                }
             ]
         }
     ]
 }
 ```
-
 + project_name: 프로젝트 제목
 + scrap_count: 해당 프로젝트에서 스크랩한 갯수
 + card_item: 스크랩한 카드 리스트
