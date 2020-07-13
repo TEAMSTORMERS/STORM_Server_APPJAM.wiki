@@ -49,8 +49,6 @@
   ]
 }
 ```
-
-- rount_participants_list: 라운드 참여자들 목록
 - user_name: 라운드 참여자의 이름
 - user_img: 라운드 참여자의 프로필 이미지
 
