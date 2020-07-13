@@ -23,16 +23,18 @@
 
 ```
 {
-   "user_idx": 0,
+   "user_idx": 1,
    "project_idx": 1,
-   "round_idx": 0,
-   "card_img": "5Sbcxbm~~클라가 보내주는 이미지 어떻게 처리하는지 일단 보류"
+   "round_idx": 1,
+   "card_img": "",
+   "card_txt" : "고양이랑 같이 커피를 마실 수 있는 곳!"
 }
 ```
 - user_idx: 유저 인덱스
 - project_idx: 프로젝트 인덱스
-- card_img: 클라에서 보내준 이미지 디비에 저장.
-- round_idx: 0
+- round_idx: 라운드 인덱스
+- card_img: 카드 이미지 (이미지가 존재할 경우 텍스트 null)
+- card_txt: 카드 텍스트 (텍스트가 존재할 경우 이미지 null)
 
 
 
