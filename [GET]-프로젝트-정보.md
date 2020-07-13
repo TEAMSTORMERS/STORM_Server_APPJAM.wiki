@@ -34,7 +34,6 @@
     "success": true,
     "data": [
         {
-            "project_idx": 15,
             "project_name": "스톰의 우당탕탕 프로젝트!",
             "project_comment": "반가워요~!",
             "project_code": "qsftr6kbpxn"
