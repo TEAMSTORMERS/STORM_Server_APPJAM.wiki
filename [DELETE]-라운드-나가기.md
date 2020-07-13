@@ -6,14 +6,18 @@
 | ------ | ------------------------ | ---------------------------------------- |
 | DELETE | round/leave | 유저가 라운드에 참여하고 있는 정보 삭제. |
 
+### Request Body
 
-Request Body
+```
 {
-   "user_idx" : INT,
-   "round_idx ": INT
+  "user_idx": INT,
+  "round_idx": INT
 }
-user_idx: 유저 인덱스
-round_idx : 라운드 인덱스
+```
+
+- 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
+- user_idx : 사용자 인덱스
+- round_idx : 라운드 인덱스
 
 
 ### Request Header
