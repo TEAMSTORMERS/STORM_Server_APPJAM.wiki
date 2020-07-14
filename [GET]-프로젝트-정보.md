@@ -32,10 +32,11 @@
 {
     "status": 200,
     "success": true,
-    "data":{
-         "project_name": "스톰의 우당탕탕 프로젝트!",
-         "project_comment": "반가워요~!",
-         "project_code": "qsftr6kbpxn"
+    "message": "프로젝트 정보 출력 성공",
+    "data": {
+        "project_name": "플젝이름",
+        "project_comment": "한마디다",
+        "project_code": "d7bfp2gxpi"
     }
 }
 ```
