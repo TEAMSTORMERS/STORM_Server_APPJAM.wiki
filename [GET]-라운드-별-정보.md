@@ -41,7 +41,7 @@
         {
             "round_number": 1,
             "round_purpose": "이번 라운드 목표는 ~에요!",
-            "round_time": "10:00",
+            "round_time": 10,
             "round_participant": [
                { 
                   "user_name": "조충범",
@@ -60,7 +60,7 @@
         {
             "round_number": 2,
             "round_purpose": "이번 라운드 목표는 ~에요!",
-            "round_time": "15:00",
+            "round_time": 15,
             "round_participant": [
                { 
                   "user_name": "조충범2",
