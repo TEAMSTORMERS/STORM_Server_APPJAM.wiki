@@ -48,7 +48,17 @@
         {
             "project_idx": 4,
             "project_name": "dsfasf",
-            "card_list": []
+            "card_list": [
+               {
+                    "card_img": "ㅁㅁㅁㅁ",
+                    "card_txt": ""
+                },
+                {
+                    "card_img": null,
+                    "card_txt": "ㅁㅁㅁㅁ"
+                }
+
+]
         },
     ]
 }
