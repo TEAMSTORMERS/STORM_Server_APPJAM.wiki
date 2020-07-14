@@ -57,15 +57,15 @@
                     "card_img": null,
                     "card_txt": "ㅁㅁㅁㅁ"
                 }
-
-                        ]
+            ]
         },
     ]
 }
 ```
-- idx: 프로젝트 인덱스(project_idx)
-- name: 프로젝트 이름(project_name)
-- card: 해당 프로젝트의 카드 내용(img 또는 txt)
+- project_idx: 프로젝트 인덱스(project_idx)
+- project_name: 프로젝트 이름(project_name)
+- card_img: 해당 프로젝트의 카드 이미지
+- card_txt: 해당 프로젝트의 카드 텍스트
 
 **ㅤ**
 
