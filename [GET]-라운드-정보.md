@@ -39,7 +39,7 @@
       "round_idx" : INT,
       "round_number" : INT,
       "round_purpose" : STRING,
-      "round_time" : STRING
+      "round_time" : INT
   }
 }
 ```
