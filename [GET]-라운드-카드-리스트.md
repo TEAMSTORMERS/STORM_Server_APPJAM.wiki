@@ -39,7 +39,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "해당 라운드 카드 리스트 정보들을 불러오는데에 성공했습니다.",
+    "message": "라운드 카드 정보 출력 성공",
     "data": {
         "project_name": "프로젝트 명",
         "round_number": 3,
@@ -91,7 +91,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "해당 라운드 카드 리스트 정보들을 불러오는데에 실패했습니다."
+    "message": "라운드 카드 정보 출력 실패"
 }
 ```
 
