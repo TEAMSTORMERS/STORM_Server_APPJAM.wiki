@@ -20,8 +20,8 @@
 ### Request Body
 ```
 {
- "user_idx": STRING,
- "card_idx": STRING,
+ "user_idx": INT,
+ "card_idx": INT,
  "memo_content" : STRING
 }
 ```
