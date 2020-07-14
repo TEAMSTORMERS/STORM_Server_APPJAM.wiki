@@ -48,12 +48,12 @@
         "card_list": [
           {
             "card_idx": 1,
-            "card_img": "http://~",
+            "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594755728417.png",
             "card_txt": null
           },
           {
             "card_idx": 2,
-            "card_img": "http://~",
+            "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594755728417.png",
             "card_txt": null
           },
           {
