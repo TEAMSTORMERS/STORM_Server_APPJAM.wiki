@@ -33,11 +33,11 @@
   "status": 200,
   "success": true,
   "message": "라운드 카운트 정보 출력 성공",
-  "round_count" : 1
+  "data" : 1
 }
 ```
 
-* round_count : 현재 몇 라운드인지를 나타내는 수
+* data : 현재 몇 라운드인지를 나타내는 수
 
 
 
