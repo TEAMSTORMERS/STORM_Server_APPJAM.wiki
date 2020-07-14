@@ -32,9 +32,9 @@
   "message": "참여한 프로젝트의 리스트 조회 성공",
    "data": [
         {
-            "idx": 17,
-            "name": "스톰의 우당탕탕 프로젝트!",
-            "card": [
+            "project_idx": 1,
+            "project_name": "스톰의 우당탕탕 프로젝트!",
+            "card_list": [
                 {
                     "card_img": "",
                     "card_txt": "아랄아만아라안만"
