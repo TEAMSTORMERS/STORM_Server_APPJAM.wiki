@@ -22,7 +22,7 @@
 {
    "project_idx" : INT,
    "round_purpose": STRING,
-   "round_time": STRING
+   "round_time": INT
 }
 ```
 
