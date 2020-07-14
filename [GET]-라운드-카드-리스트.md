@@ -44,7 +44,7 @@
         "project_name": "프로젝트 명",
         "round_number": 3,
         "round_purpose": "라운드 목표",
-        "round_time": "10:00",
+        "round_time": 10,
         "card_list": [
           {
             "card_idx": 1,
