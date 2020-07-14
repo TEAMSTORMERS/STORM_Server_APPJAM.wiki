@@ -30,21 +30,26 @@
   "status": 200,
   "success": true,
   "message": "참여한 프로젝트의 리스트 조회 성공",
-   "data": [
+    "data": [
         {
-            "project_idx": 1,
-            "project_name": "스톰의 우당탕탕 프로젝트!",
+            "project_idx": 3,
+            "project_name": "peace",
             "card_list": [
                 {
-                    "card_img": "",
-                    "card_txt": "아랄아만아라안만"
+                    "card_img": "ㅁㅁㅁㅁ",
+                    "card_txt": ""
                 },
                 {
-                    "card_img": "https://~",
-                    "card_txt": ""
+                    "card_img": null,
+                    "card_txt": "ㅁㅁㅁㅁ"
                 }
             ]
-        }
+        },
+        {
+            "project_idx": 4,
+            "project_name": "dsfasf",
+            "card_list": []
+        },
     ]
 }
 ```
