@@ -49,21 +49,21 @@
           {
             "card_idx": 1,
             "card_img": "http://~",
-            "card_txt": ""
+            "card_txt": null
           },
           {
             "card_idx": 2,
             "card_img": "http://~",
-            "card_txt": ""
+            "card_txt": null
           },
           {
             "card_idx": 3,
-            "card_img": "",
+            "card_img": null,
             "card_txt": "텍스트가 있으면"
           },
           {
             "card_idx": 4,
-            "card_img": "",
+            "card_img": null,
             "card_txt": "이미지가 없지!"
           }
       ]
