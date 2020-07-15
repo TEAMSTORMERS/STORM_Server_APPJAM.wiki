@@ -34,14 +34,12 @@
     "success": true,
     "message": "프로젝트 정보 출력 성공",
     "data": {
-        "project_name": "플젝이름",
-        "project_comment": "한마디다",
+        "project_name": "프로젝트1",
+        "project_comment": "한 마디는 비워둘 수 있습니다.",
         "project_code": "d7bfp2gxpi"
     }
 }
 ```
-
-- project_idx : 프로젝트 인덱스
 - project_name : 프로젝트 이름
 - project_comment : 호스트 한 마디
 - project_code: 프로젝트 참여 코드
@@ -66,7 +64,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "프로젝트 정보 출력 실패"
+  "message": "서버 에러"
 }
 ```
 
