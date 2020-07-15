@@ -1,11 +1,15 @@
 ## [GET] 프로젝트 참여자 목록
 
+<br>
+<br>
+
 | 메소드 |       경로       | 설명 |
 | :----: | :--------------: | :--: |
 |  GET  | /project/enter/:project_idx | 프로젝트 대기 화면에서 프로젝트 참여자 목록 보여주기 |
 
 
-
+<br>
+<br>
 
 
 ### Request Query
@@ -14,11 +18,14 @@
 | ------------ | -------------------- | ---- | -------- |
 | :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 
-
+<br>
+<br>
 
 ### Response
 
-< Success >
+<br> 
+
+<b>< Success >
 
 ```javascript
 {
@@ -40,11 +47,11 @@
 - user_name : 프로젝트 참여자의 이름
 - user_img : 프로젝트 참여자의 프로필 이미지
 
-**ㅤ**
+<br>
 
-< Fail >
+<b>< Fail >
 
-- 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -54,7 +61,7 @@
 }
 ```
 
-- 서버 에러
+2. 서버 에러
 
 ```javascript
 {
