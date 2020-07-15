@@ -49,7 +49,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "카드 메모 입력이 성공적으로 이루어졌습니다.",
+    "message": "메모 추가 성공"
 }
 ```
 <br>
@@ -57,12 +57,12 @@
 <b> < Fail >
 
 
-1. 통신 실패 
+1. 데이터 누락
 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "카드 메모 입력에 실패했습니다."
+    "message": "필요한 값이 없습니다."
 }
 ```
