@@ -30,9 +30,9 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "프로젝트 참여자 목록에서 삭제 완료"
+    "status": 200,
+    "success": true,
+    "message": "프로젝트 참여자 목록에서 삭제 완료"
 }
 ```
 
@@ -56,7 +56,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "프로젝트 나가기 실패"
+  "message": "서버 에러"
 }
 ```
 
