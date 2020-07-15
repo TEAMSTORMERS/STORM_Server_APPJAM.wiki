@@ -32,7 +32,6 @@
   "project_code": STRING
 }
 ```
-
 * 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
 * user_idx : 사용자 인덱스
 * project_code : 프로젝트 참여 코드
@@ -53,7 +52,6 @@
     }
 }
 ```
-
 - project_idx: 프로젝트 인덱스
 
 **ㅤ**
@@ -76,7 +74,7 @@
 {
   "status": 400,
   "success": false,
-  "message": "유효하지 않은 코드입니다."
+  "message": "필요한 값이 없습니다."
 }
 ```
 
@@ -86,7 +84,6 @@
 {
   "status": 500,
   "success": false,
-  "message": "프로젝트 참여 실패"
+  "message": "서버 에러"
 }
 ```
-
