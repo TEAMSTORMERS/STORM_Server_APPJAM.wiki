@@ -41,13 +41,13 @@
         "scrap_count": 2,
         "card_item": [
             {
-                "card_idx": 37,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594792139376.png",
+                "card_idx": 24,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/4651329876525.png",
                 "card_txt": ""
             },
             {
-                "card_idx": 38,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594792138418.png",
+                "card_idx": 37,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/3654689784515.png",
                 "card_txt": ""
             }
         ]
@@ -55,7 +55,7 @@
 }
 ```
 + project_name: 프로젝트 제목
-+ scrap_count: 해당 프로젝트에서 스크랩한 갯수
++ scrap_count: 해당 프로젝트에서 스크랩한 카드 수
 + card_item: 스크랩한 카드 리스트
 + card_idx: 카드 인덱스
 + card_img: 카드 이미지
@@ -72,12 +72,6 @@
 {
     "status": 400,
     "success": false,
-    "message": "프로젝트에서 스크랩한 카드들의 정보를 가져오는데에 실패했습니다."
+    "message": "필요한 값이 없습니다."
 }
 ```
-
-
-
-### ㅤ
-
-### ㅤ
