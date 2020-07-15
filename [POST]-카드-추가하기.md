@@ -52,9 +52,11 @@
 {
     "status": 200,
     "success": true,
-    "message": "카드 추가 성공"
+    "message": "카드 추가 성공",
+    "data": 11
 }
 ```
++ data : 추가된 card_idx
 
 <br>
 
