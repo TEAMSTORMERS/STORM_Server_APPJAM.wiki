@@ -34,38 +34,37 @@
     "success": true,
     "message": "라운드 카드 정보 출력 성공",
     "data": {
-        "project_name": "프로젝트 명",
-        "round_number": 3,
-        "round_purpose": "라운드 목표",
+        "project_name": "프로젝트1",
+        "round_number": 1,
+        "round_purpose": "라운드 목표는 필수입니다",
         "round_time": 10,
         "card_list": [
-          {
-            "card_idx": 1,
-            "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594755728417.png",
-            "card_txt": null
-          },
-          {
-            "card_idx": 2,
-            "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594755728417.png",
-            "card_txt": null
-          },
-          {
-            "card_idx": 3,
-            "card_img": null,
-            "card_txt": "텍스트가 있으면"
-          },
-          {
-            "card_idx": 4,
-            "card_img": null,
-            "card_txt": "이미지가 없지!"
-          }
-      ]
-}
-
+            {
+                "card_idx": 1,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1111111111111.png",
+                "card_txt": ""
+            },
+            {
+                "card_idx": 2,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/2222222222222.png",
+                "card_txt": ""
+            },
+            {
+                "card_idx": 3,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/33333333333333.png",
+                "card_txt": ""
+            },
+            {
+                "card_idx": 4,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/44444444444444.png",
+                "card_txt": ""
+            }
+        ]
+    }
 }
 ```
-- project_name: 프로젝트 명
-- round_number: 해당 라운드
+- project_name: 프로젝트 이름
+- round_number: 해당 라운드가 몇 라운드인지
 - round_purpose: 라운드 목표
 - round_time: 라운드 소요 시간
 - card_list: 라운드 카드 리스트
@@ -78,18 +77,12 @@
 ### < Fail >
 
 
-- 통신 실패 
+- 데이터 누락 
 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "라운드 카드 정보 출력 실패"
+    "message": "필요한 값이 없습니다."
 }
 ```
-
-
-
-### ㅤ
-
-### ㅤ
