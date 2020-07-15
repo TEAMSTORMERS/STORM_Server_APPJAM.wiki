@@ -35,16 +35,14 @@
     "status": 200,
     "success": true,
     "message": "카드 상세 정보 조회 성공",
-    "data": [
-        {
-            "card_idx": 1,
-            "card_img": "http://~",
-            "card_txt": null,
-            "memo_content": null,
-            "user_img": "http://~",
-            "scrap_flag": 0
-        }
-    ]
+    "data": {
+        "card_idx": 15,
+        "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/11111456657411.png",
+        "card_txt": null,
+        "memo_content": "처음에 카드를 클릭했을 때는 메모가 없기 때문에 null을 반환합니다.",
+        "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/12386962563254.png"
+        "scrap_flag": 0
+    }
 }
 ```
 - card_idx: 카드 인덱스
@@ -52,25 +50,19 @@
 - card_txt: 카드 텍스트(이미지가 있으면 텍스트는 null)
 - memo_content: 메모 내용
 - user_img: 카드를 작성한 유저 이미지
-- scrap_flag: 스크랩이 되어 있으면 1, 되어있지 않다면 0 값을 보내준다.
+- scrap_flag: 스크랩이 되어 있으면 1, 되어있지 않다면 0
 
 <br>
 
 <b> < Fail >
 
 
-- 통신 실패 
+- 데이터 누락
 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "카드 상세 정보 조회 실패"
+    "message": "필요한 값이 없습니다."
 }
 ```
-
-
-
-### ㅤ
-
-### ㅤ
