@@ -1,5 +1,7 @@
 ## [GET] 라운드 카드 리스트
 
+<br>
+<br>
 
 
 | 메소드 | 경로                        | 설명                                  |
@@ -7,7 +9,8 @@
 | GET    | round/cardList/:project_idx/:round_idx | 라운드 카드 리스트 정보들을 가져온다. |
 
 
-
+<br>
+<br>
 
 
 
@@ -19,14 +22,15 @@
 | :round_idx   | 라운드 인덱스   | INT  | NOT NULL |
 
 
-
+<br>
+<br>
 
 
 ## Response
 
 
 
-### < Success >
+<b> < Success >
 
 ```json
 {
@@ -72,12 +76,12 @@
 - card_img: 카드 이미지
 - card_txt: 카드 텍스트
 
-#### ㅤ
+<br>ㅤ
 
-### < Fail >
+<b> < Fail >
 
 
-- 데이터 누락 
+1. 데이터 누락 
 
 ```json
 {
