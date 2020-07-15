@@ -1,10 +1,14 @@
 ## [GET] 라운드 참여자 목록
 
+<br>
+<br>
+
 | 메소드 |            경로             | 설명 |
 | :----: | :-------------------------: | :--: |
 |  GET   | round/memberList/:round_idx | 라운드 참여 목록 받아오기 |
 
-
+<br>
+<br>
 
 
 ### Request Query
@@ -13,11 +17,12 @@
 | ------------ | -------------------- | ---- | -------- |
 | :round_idx | 해당 라운드 인덱스 | INT  | NOT NULL |
 
-
+<br>
+<br>
 
 ### Response
 
-< Success >
+<b> < Success >
 
 ```javascript
 {
@@ -39,10 +44,11 @@
 - user_name: 라운드 참여자의 이름
 - user_img: 라운드 참여자의 프로필 이미지
 
+<br>
 
-< Fail >
+<b>< Fail >
 
-- 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -52,7 +58,7 @@
 }
 ```
 
-- 서버 에러
+2. 서버 에러
 
 ```javascript
 {
