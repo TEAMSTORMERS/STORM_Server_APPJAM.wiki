@@ -26,20 +26,19 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "라운드 정보 출력 성공",
-  "data" : {
-      "round_idx" : INT,
-      "round_number" : INT,
-      "round_purpose" : STRING,
-      "round_time" : INT
-  }
+    "status": 200,
+    "success": true,
+    "message": "라운드 정보 출력 성공",
+    "data": {
+        "round_idx": 1,
+        "round_number": 1,
+        "round_purpose": "라운드 목표는 필수로 작성해야 합니다.",
+        "round_time": 10
+    }
 }
 ```
-
 * round_idx : 라운드 인덱스
-* round_number : 라운드 넘버
+* round_number : 현재 몇 라운드인지
 * round_purpose : 라운드 목표
 * round_time : 라운드 소요 시간
 
@@ -63,7 +62,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "라운드 정보 출력 실패"
+  "message": "서버 에러"
 }
 ```
 
