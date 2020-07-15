@@ -1,9 +1,14 @@
 ## [DELETE] 프로젝트 나가기
 
+<br>
+<br>
+
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 | DELETE | /project/:user_idx/:project_idx | 프로젝트 대기 화면에서 나가면 프로젝트 참여 명단에서 해당 유저 삭제하기 |
 
+<br>
+<br>
 
 
 ### Request Header
@@ -14,6 +19,8 @@
 }
 ```
 
+<br>
+<br>
 
 ### Request Query
 
@@ -23,10 +30,14 @@
 | :project_idx | 프로젝트 인덱스 | INT  | NOT NULL |
 
 
+<br>
+<br>
 
 ### Response
 
-< Success >
+<br>
+
+<b> < Success >
 
 ```javascript
 {
@@ -36,11 +47,11 @@
 }
 ```
 
-**ㅤ**
+<br>
 
-< Fail >
+<b>< Fail >
 
-- 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -50,7 +61,7 @@
 }
 ```
 
-- 서버 에러
+2. 서버 에러
 
 ```javascript
 {
