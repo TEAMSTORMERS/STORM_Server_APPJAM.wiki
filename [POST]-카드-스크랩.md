@@ -1,5 +1,7 @@
 ## [POST] 카드 스크랩
 
+<br>
+<br>
 
 
 | 메소드 | 경로                    | 설명                    |
@@ -7,6 +9,8 @@
 | POST   | /card/scrap | 해당 카드를 스크랩한다. |
 
 
+<br>
+<br>
 
 ### Request Body
 
@@ -21,12 +25,14 @@
 * card_idx : 카드 인덱스
 * user_idx : 사용자 인덱스
 
+<br>
+<br>
 
 ## Response
 
 
 
-### < Success >
+<b> < Success >
 
 ```json
 {
@@ -36,18 +42,19 @@
 }
 ```
 
+<br>
+<br>
+ ㅤ
 
-#### ㅤ
-
-### < Fail >
+<b> < Fail >
 
 
-- 데이터 누락
+1. 통신 실패 
 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "필요한 값이 없습니다."
+    "message": "카드 스크랩 실패"
 }
 ```
