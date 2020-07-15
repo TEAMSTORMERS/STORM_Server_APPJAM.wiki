@@ -24,7 +24,6 @@
   "round_idx": INT
 }
 ```
-
 - 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
 - user_idx : 사용자 인덱스
 - round_idx : 라운드 인덱스
@@ -37,9 +36,9 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "라운드 참여자 목록 추가 성공"
+    "status": 200,
+    "success": true,
+    "message": "라운드 참여자 목록 추가 성공"
 }
 ```
 
@@ -63,7 +62,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "라운드 참여자 목록 추가 실패"
+  "message": "서버 에러"
 }
 ```
 
