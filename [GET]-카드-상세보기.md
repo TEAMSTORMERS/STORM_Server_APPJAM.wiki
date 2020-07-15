@@ -1,13 +1,15 @@
 ## [GET] 카드 상세보기
 
-
+<br>
+<br>
 
 | 메소드 | 경로                    | 설명                           |
 | ------ | ----------------------- | ------------------------------ |
 | GET    | /card/memo/:user_idx/:card_idx | 해당 카드의 정보들을 가져온다. |
 
 
-
+<br>
+<br>
 
 
 ### Request Query
@@ -18,14 +20,15 @@
 | :card_idx | 카드 인덱스 | INT  | NOT NULL |
 
 
-
+<br>
+<br>
 
 
 ## Response
 
 
 
-### < Success >
+<b> < Success >
 
 ```json
 {
@@ -51,9 +54,9 @@
 - user_img: 카드를 작성한 유저 이미지
 - scrap_flag: 스크랩이 되어 있으면 1, 되어있지 않다면 0 값을 보내준다.
 
-#### ㅤ
+<br>
 
-### < Fail >
+<b> < Fail >
 
 
 - 통신 실패 
