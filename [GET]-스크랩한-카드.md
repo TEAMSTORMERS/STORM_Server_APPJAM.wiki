@@ -1,5 +1,7 @@
 ## [GET] 스크랩한 카드
 
+<br>
+<br>
 
 
 | 메소드 | 경로                       | 설명                                                         |
@@ -8,7 +10,8 @@
 
 
 
-
+<br>
+<br>
 
 
 ### Request Query
@@ -19,12 +22,14 @@
 | :project_idx | 프로젝트 인덱스 | INT  | NOT NULL |
 
 
+<br>
+<br>
 
-## Response
+
+### Response
 
 
-
-### < Success >
+<b> < Success > </b>
 
 ```json
 {
@@ -52,13 +57,16 @@
 + project_name: 프로젝트 제목
 + scrap_count: 해당 프로젝트에서 스크랩한 갯수
 + card_item: 스크랩한 카드 리스트
++ card_idx: 카드 인덱스
++ card_img: 카드 이미지
++ card_txt: 카드 텍스트
 
-#### ㅤ
+<br>
 
-### < Fail >
+<b> < Fail > <b>
 
 
-- 데이터 누락 
+1. 데이터 누락 
 
 ```json
 {
