@@ -3,6 +3,7 @@
 
 <br>
 <br>
+
 | 메소드 | 경로             | 설명                |
 | ------ | ---------------- | ------------------- |
 | GET    | round/roundFinalInfo/:project_idx | 최종 라운드 별 정보 |
@@ -20,7 +21,9 @@
 <br>
 
 ## Response
+
 <br>
+
 ### < Success >
 
 ```json
@@ -82,10 +85,12 @@
 
 <br>
 <br>
+
 ### < Fail >
 
 <br>
-- 데이터 누락 
+
+1. 데이터 누락 
 
 ```json
 {
