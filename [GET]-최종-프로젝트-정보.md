@@ -30,24 +30,21 @@
 {
     "status": 200,
     "success": true,
-    "message": "최종 정리 뷰 라운드 별 모든 정보 받아오기 성공.",
-    "data":{
-        "project_name": "프로젝트 제목",
-        "project_date": "2020-07-07",
-        "round_count": 7,
+    "message": "최종 정리 뷰 라운드 별 정보 출력 성공",
+    "data": {
+        "project_name": "테스트 프로젝트",
+        "project_date": "2020.07.15",
+        "round_count": 2,
         "project_participants_list": [
-             "http://~",
-             "http://~",
-             "http://~",
-             "http://~"
+            "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/874512364584656.png",
+            "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/5789465316487945.png"
         ]
-     }
+    }
 }
 ```
-
 + project_name: 프로젝트 제목
-+ project_date: 프로젝트 시작 날짜/시간
-+ round_count: 총 라운드 갯수
++ project_date: 프로젝트 진행 날짜
++ round_count: 진행한 총 라운드 수
 + project_participants_list: 프로젝트 참여 유저 이미지 리스트
 
 <br>
@@ -55,18 +52,12 @@
 <b> < Fail >
 
 
-- 통신 실패 
+- 데이터 누락
 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "최종 프로젝트 정보를 가져오는데에 실패했습니다."
+    "message": "필요한 값이 없습니다."
 }
 ```
-
-
-
-### ㅤ
-
-### ㅤ
