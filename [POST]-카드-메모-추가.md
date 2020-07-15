@@ -1,11 +1,15 @@
 ## [POST] 카드 메모 추가
 
+<br>
+<br>
 
 
 | 메소드 | 경로                    | 설명                         |
 | ------ | ----------------------- | ---------------------------- |
 | POST   | /card/memo | 해당 카드에 메모를 추가한다. |
 
+<br>
+<br>
 
 
 ### Request Header
@@ -15,6 +19,9 @@
     "Content-Type": "application/json"
 }
 ```
+
+<br>
+<br>
 
 
 ### Request Body
@@ -31,10 +38,12 @@
 * memo_content : 메모 내용
 
 
+<br>
+<br>
 
 
 ### Response
-### < Success >
+<b> < Success >
 
 ```json
 {
@@ -43,12 +52,12 @@
     "message": "카드 메모 입력이 성공적으로 이루어졌습니다.",
 }
 ```
+<br>
+
+<b> < Fail >
 
 
-### < Fail >
-
-
-- 통신 실패 
+1. 통신 실패 
 
 ```json
 {
