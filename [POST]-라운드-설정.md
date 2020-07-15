@@ -1,10 +1,15 @@
 ## [POST] 라운드 설정
 
+<br>
+<br>
+
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 |  POST  | round/setting | 라운드 목표, 소요 시간 설정하기 |
 
 
+<br>
+<br>
 
 ### Request Header
 
@@ -14,7 +19,8 @@
 }
 ```
 
-
+<br>
+<br>
 
 ### Request Body
 
@@ -30,11 +36,14 @@
 - project_purpose : 라운드 목표
 - project_time : 라운드 소요 시간
 
-
+<br>
+<br>
 
 ### Response
 
-< Success >
+<br>
+
+<b>< Success >
 
 ```javascript
 {
@@ -44,11 +53,11 @@
 }
 ```
 
+<br>
 
+<b> < Fail >
 
-< Fail >
-
-- 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -58,7 +67,7 @@
 }
 ```
 
-- 서버 에러
+2. 서버 에러
 
 ```javascript
 {
