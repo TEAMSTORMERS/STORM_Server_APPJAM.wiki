@@ -80,6 +80,6 @@
 {
   "status": 500,
   "success": false,
-  "message": "참여 프로젝트 정보 업데이트 실패"
+  "message": "서버 에러"
 }
 ```
