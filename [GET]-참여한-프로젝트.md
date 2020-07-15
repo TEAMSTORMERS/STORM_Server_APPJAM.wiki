@@ -5,13 +5,6 @@
 |  GET   | /project/user/:user_idx | 해당 유저가 참여한 프로젝트의 목록 보여주기 |
 
 
-### Request Header
-
-```
-{
- "Content-Type": "application/json"
-}
-```
 
 
 ### Request Query
