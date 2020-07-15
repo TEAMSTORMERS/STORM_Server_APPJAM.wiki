@@ -6,7 +6,7 @@
 
 | 메소드 | 경로             | 설명                |
 | ------ | ---------------- | ------------------- |
-| GET    | round/roundFinalInfo/:project_idx | 최종 라운드 별 정보 |
+| GET    | round/roundFinalInfo/:project_idx | 해당 프로젝트의 라운드 정보들 출력 |
 
 <br>
 <br>
