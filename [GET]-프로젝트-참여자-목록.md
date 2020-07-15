@@ -22,23 +22,21 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "프로젝트 참여자 목록 출력 성공",
-  "data": [
+    "status": 200,
+    "success": true,
+    "message": "프로젝트 참여자 목록 출력 성공",
+    "data": [
         {
-            "user_name": "7",
-            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/image/origin/1594207456158.png"
+            "user_name": "testuser1",
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/89764531234852.png"
         },
         {
-            "user_name": "5",
-            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/image/1594207180845.png"
+            "user_name": "testuser2",
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/49547219246464.png"
         }
     ]
 }
 ```
-
-- project_participants_list : 프로젝트 참여자들 목록
 - user_name : 프로젝트 참여자의 이름
 - user_img : 프로젝트 참여자의 프로필 이미지
 
@@ -62,7 +60,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "프로젝트 참여자 목록 출력 실패"
+  "message": "서버 에러"
 }
 ```
 
