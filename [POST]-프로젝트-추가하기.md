@@ -1,12 +1,16 @@
 ## [POST] 프로젝트 추가하기
 
+<br>
+<br>
+
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 |  POST  | /project | HOST가 새로운 프로젝트를 추가하기 |
 
 
 
-
+<br>
+<br>
 
 
 
@@ -20,7 +24,8 @@
 
 
 
-
+<br>
+<br>
 
 
 
@@ -40,10 +45,14 @@
 * user_idx : 사용자 인덱스
 
 
+<br>
+<br>
 
 ### Response
 
-< Success >
+<br>
+
+<b>< Success >
 
 ```javascript
 {
@@ -59,11 +68,11 @@
 - project_code: 프로젝트 참여 코드
 - project_idx: 프로젝트 인덱스
 
+<br>
 
+<b>< Fail >
 
-< Fail >
-
-- 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -73,7 +82,7 @@
 }
 ```
 
-- 서버 에러
+2. 서버 에러
 
 ```javascript
 {
