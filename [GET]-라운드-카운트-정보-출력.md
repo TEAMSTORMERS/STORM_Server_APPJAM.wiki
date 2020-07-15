@@ -22,10 +22,10 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "라운드 카운트 정보 출력 성공",
-  "data" : 1
+    "status": 200,
+    "success": true,
+    "message": "라운드 카운트 정보 출력 성공",
+    "data": 1
 }
 ```
 
@@ -51,7 +51,6 @@
 {
   "status": 500,
   "success": false,
-  "message": "라운드 카운트 정보 출력 실패"
+  "message": "서버 에러"
 }
 ```
-
