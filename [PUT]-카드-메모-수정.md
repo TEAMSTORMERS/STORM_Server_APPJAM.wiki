@@ -8,15 +8,6 @@
 
 
 
-### Request Header
-
-```
-{
-    "Content-Type": "application/json"
-}
-```
-
-
 
 ### Request Body
 
