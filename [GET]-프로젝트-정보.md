@@ -1,10 +1,14 @@
 ## [GET] 프로젝트 정보
 
+<br>
+<br>
+
 | 메소드 |       경로       | 설명 |
 | :----: | :--------------: | :--: |
 |  GET  | /project/:project_idx | 프로젝트 대기 화면에서 프로젝트 정보 보여주기 |
 
-
+<br>
+<br>
 
 ### Request Header
 
@@ -14,7 +18,8 @@
 }
 ```
 
-
+<br>
+<br>
 
 ### Request Query
 
@@ -22,11 +27,14 @@
 | ------------ | -------------------- | ---- | -------- |
 | :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 
-
+<br>
+<br>
 
 ### Response
 
-< Success >
+<br>
+
+<b>< Success >
 
 ```javascript
 {
@@ -44,11 +52,11 @@
 - project_comment : 호스트 한 마디
 - project_code: 프로젝트 참여 코드
 
-**ㅤ**
+<br>
 
-< Fail >
+<b>< Fail >
 
-- 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -58,7 +66,7 @@
 }
 ```
 
-- 서버 에러
+2. 서버 에러
 
 ```javascript
 {
