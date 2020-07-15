@@ -31,38 +31,22 @@
     "status": 200,
     "success": true,
     "message": "최종 정리 뷰 라운드 별 모든 정보 받아오기 성공.",
-    "data":
-        {
-            "project_name": "프로젝트 제목",
-            "scrap_count": 5,
-            "card_item": [
-               {
-                "card_idx": 1,
-                "card_img": "http://~",
+    "data": {
+        "project_name": "테스트 프로젝트",
+        "scrap_count": 2,
+        "card_item": [
+            {
+                "card_idx": 37,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594792139376.png",
                 "card_txt": ""
-               },
-               {
-                "card_idx": 2,
-                "card_img": "http://~",
+            },
+            {
+                "card_idx": 38,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594792138418.png",
                 "card_txt": ""
-               },
-               {
-                "card_idx": 3,
-                "card_img": "http://~",
-                "card_txt": ""
-               },
-               {
-                "card_idx": 4,
-                "card_img": "",
-                "card_txt": "텍스트가 있으면"
-               },
-                {
-                "card_idx": 5,
-                "card_img": "",
-                "card_txt": "이미지가 없지!"
-               }
-            ]
-        }
+            }
+        ]
+    }
 }
 ```
 + project_name: 프로젝트 제목
