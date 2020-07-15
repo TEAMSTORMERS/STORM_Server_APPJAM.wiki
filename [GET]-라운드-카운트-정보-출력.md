@@ -1,11 +1,15 @@
 ## [GET] 라운드 카운트 정보 출력
 
+<br>
+<br>
+
 | 메소드 |       경로       | 설명 |
 | :----: | :--------------: | :--: |
 |  GET   | /round/count/:project_idx | 라운드 설정 화면에서 몇 라운드인지 라운드 수 정보 출력하기 |
 
 
-
+<br>
+<br>
 
 
 ### Request Query
@@ -15,10 +19,14 @@
 | :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 
 
+<br>
+<br>
 
 ### Response
 
-< Success >
+<br>
+
+<b>< Success >
 
 ```javascript
 {
@@ -31,11 +39,11 @@
 
 * data : 현재 몇 라운드인지를 나타내는 수
 
+<br>
 
+<b> < Fail >
 
-< Fail >
-
-- 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -45,7 +53,7 @@
 }
 ```
 
-- 서버 에러
+2. 서버 에러
 
 ```javascript
 {
