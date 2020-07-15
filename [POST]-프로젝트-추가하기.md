@@ -51,15 +51,15 @@
     "success": true,
     "message": "프로젝트 생성 성공",
     "data": {
-        "project_code": "6nw59mf0yt2",
+        "project_code": "r2ko7ifogc",
         "project_idx": 1
     }
 }
 ```
-
 - project_code: 프로젝트 참여 코드
 - project_idx: 프로젝트 인덱스
-**ㅤ**
+
+
 
 < Fail >
 
@@ -79,7 +79,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "프로젝트 생성 실패"
+  "message": "서버 에러"
 }
 ```
 
