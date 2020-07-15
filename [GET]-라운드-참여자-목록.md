@@ -26,12 +26,12 @@
     "message": "라운드 참여자 목록 출력 성공",
     "data": [
         {
-            "user_name": "test2",
-            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594790380713.png"
+            "user_name": "test1",
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/456998741365.png"
         },
         {
-            "user_name": "test",
-            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1594790014738.png"
+            "user_name": "test2",
+            "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/6986324741554.png"
         }
     ]
 }
