@@ -4,7 +4,7 @@
 
 | 메소드 | 경로                       | 설명                                                         |
 | ------ | -------------------------- | ------------------------------------------------------------ |
-| GET    | .../:user_idx/:project_idx | 최종 정리 뷰에서 해당 프로젝트에서 스크랩한 모든 카드 리스트 불러오기 |
+| GET    | /project/finalScarpList/:user_idx/:project_idx | 최종 정리 뷰에서 해당 프로젝트에서 스크랩한 모든 카드 리스트 불러오기 |
 
 
 
@@ -31,7 +31,7 @@
     "status": 200,
     "success": true,
     "message": "최종 정리 뷰 라운드 별 모든 정보 받아오기 성공.",
-    "data": [
+    "data":
         {
             "project_name": "프로젝트 제목",
             "scrap_count": 5,
@@ -62,34 +62,7 @@
                 "card_txt": "이미지가 없지!"
                }
             ]
-        },
-        {
-            "project_name": "프로젝트 제목2",
-            "scrap_count": 4,
-            "card_item": [
-               {
-                "card_idx": 6,
-                "card_img": "http://~",
-                "card_txt": ""
-               },
-               {
-                "card_idx": 7,
-                "card_img": "http://~",
-                "card_txt": ""
-               },
-               {
-                "card_idx": 8,
-                "card_img": "http://~",
-                "card_txt": ""
-               },
-               {
-                "card_idx": 9,
-                "card_img": "http://~",
-                "card_txt": ""
-               }
-            ]
         }
-    ]
 }
 ```
 + project_name: 프로젝트 제목
