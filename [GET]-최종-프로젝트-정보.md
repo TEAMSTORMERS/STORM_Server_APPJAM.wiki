@@ -1,11 +1,14 @@
 ## [GET] 최종 프로젝트 정보
 
-
+<br>
+<br>
 
 | 메소드 | 경로             | 설명                               |
 | ------ | ---------------- | ---------------------------------- |
 | GET    | project/finalInfo/:project_idx | 최종 프로젝트의 정보들을 가져온다. |
 
+<br>
+<br>
 
 
 ### Request Query
@@ -14,13 +17,14 @@
 | ------------ | --------------- | ---- | -------- |
 | :project_idx | 프로젝트 인덱스 | INT  | NOT NULL |
 
-
+<br>
+<br>
 
 ## Response
 
 
 
-### < Success >
+<b> < Success >
 
 ```json
 {
@@ -46,9 +50,9 @@
 + round_count: 총 라운드 갯수
 + project_participants_list: 프로젝트 참여 유저 이미지 리스트
 
-#### ㅤ
+<br>
 
-### < Fail >
+<b> < Fail >
 
 
 - 통신 실패 
