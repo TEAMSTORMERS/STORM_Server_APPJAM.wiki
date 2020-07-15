@@ -48,8 +48,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "카드 추가 성공",
-    
+    "message": "카드 추가 성공"
 }
 ```
 
@@ -60,18 +59,12 @@
 ### < Fail >
 
 
-- 통신 실패 
+- 데이터 누락
 
 ```json
 {
     "status": 400,
     "success": false,
-    "message": "카드 추가 실패"
+    "message": "필요한 값이 없습니다."
 }
 ```
-
-
-
-### ㅤ
-
-### ㅤ
