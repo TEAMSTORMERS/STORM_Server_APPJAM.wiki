@@ -32,11 +32,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "카드 스크랩 성공",
-    "data": {
-           "user_idx": 0,
-           "card_idx": 1
-        }
+    "message": "카드 스크랩 성공"
 }
 ```
 
