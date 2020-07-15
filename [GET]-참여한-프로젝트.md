@@ -20,38 +20,38 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "참여한 프로젝트의 리스트 조회 성공",
+    "status": 200,
+    "success": true,
+    "message": "참여한 프로젝트의 리스트 조회 성공",
     "data": [
         {
-            "project_idx": 3,
-            "project_name": "peace",
+            "project_idx": 1,
+            "project_name": "프로젝트1",
             "card_list": [
                 {
-                    "card_img": "ㅁㅁㅁㅁ",
-                    "card_txt": ""
+                    "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/213546798.png",
+                    "card_txt": null
                 },
                 {
                     "card_img": null,
-                    "card_txt": "ㅁㅁㅁㅁ"
+                    "card_txt": "카드에 메모도 적을 수 있지요"
                 }
             ]
         },
         {
-            "project_idx": 4,
-            "project_name": "dsfasf",
+            "project_idx": 2,
+            "project_name": "프로젝트2",
             "card_list": [
-               {
-                    "card_img": "ㅁㅁㅁㅁ",
-                    "card_txt": ""
+                {
+                    "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/86451235.png",
+                    "card_txt": null
                 },
                 {
                     "card_img": null,
-                    "card_txt": "ㅁㅁㅁㅁ"
+                    "card_txt": "메모를 적으면 이미지가 null이다!"
                 }
             ]
-        },
+        }
     ]
 }
 ```
