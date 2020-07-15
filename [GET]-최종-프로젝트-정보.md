@@ -5,7 +5,7 @@
 
 | 메소드 | 경로             | 설명                               |
 | ------ | ---------------- | ---------------------------------- |
-| GET    | project/finalInfo/:project_idx | 최종 프로젝트의 정보들을 가져온다. |
+| GET    | project/finalInfo/:project_idx | 프로젝트가 끝난 후 해당 프로젝트의 정보를 출력 |
 
 <br>
 <br>
