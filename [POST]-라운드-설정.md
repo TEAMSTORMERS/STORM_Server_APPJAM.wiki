@@ -38,9 +38,9 @@
 
 ```javascript
 {
-  "status": 200,
-  "success": true,
-  "message": "라운드 설정 성공"
+    "status": 200,
+    "success": true,
+    "message": "라운드 설정 성공"
 }
 ```
 
@@ -64,7 +64,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "라운드 설정 실패"
+  "message": "서버 에러"
 }
 ```
 
