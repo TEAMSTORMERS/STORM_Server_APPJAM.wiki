@@ -10,7 +10,7 @@
 
 ```
 {
- "Content-Type": "application/json"
+ "Content-Type": "multipart/form-data; boundary=<calculated when request is sent>"
 }
 ```
 
