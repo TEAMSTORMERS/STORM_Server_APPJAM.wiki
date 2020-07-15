@@ -38,30 +38,22 @@
     "success": true,
     "message": "라운드 카드 정보 출력 성공",
     "data": {
-        "project_name": "프로젝트1",
+        "project_name": "테스트 프로젝트",
         "round_number": 1,
-        "round_purpose": "라운드 목표는 필수입니다",
+        "round_purpose": "api 수정",
         "round_time": 10,
         "card_list": [
             {
-                "card_idx": 1,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/1111111111111.png",
-                "card_txt": ""
+                "card_idx": 37,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/4513468453648.png",
+                "card_txt": null,
+                "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/653125648532564.png"
             },
             {
-                "card_idx": 2,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/2222222222222.png",
-                "card_txt": ""
-            },
-            {
-                "card_idx": 3,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/33333333333333.png",
-                "card_txt": ""
-            },
-            {
-                "card_idx": 4,
-                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/44444444444444.png",
-                "card_txt": ""
+                "card_idx": 38,
+                "card_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/123456789123456.png",
+                "card_txt": null,
+                "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/312456876536465.png"
             }
         ]
     }
@@ -75,6 +67,7 @@
 - card_idx: 카드 인덱스
 - card_img: 카드 이미지
 - card_txt: 카드 텍스트
+- user_img: 카드를 생성한 유저의 이미지
 
 <br>ㅤ
 
