@@ -8,16 +8,6 @@
 
 
 
-### Request Header
-
-```
-{
-    "Content-Type": "application/json"
-}
-```
-
-
-
 ### Request Query
 
 | key          | 설명            | 타입 | 비고     |
