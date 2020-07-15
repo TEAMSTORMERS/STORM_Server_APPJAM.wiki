@@ -1,10 +1,14 @@
 ## [DELETE] 라운드 나가기
 
-
+<br>
+<br>
 
 | 메소드 | 경로                     | 설명                                     |
 | ------ | ------------------------ | ---------------------------------------- |
 | DELETE | round/leave | 유저가 라운드에 참여하고 있는 정보 삭제. |
+
+<br>
+<br>
 
 ### Request Body
 
@@ -18,7 +22,8 @@
 - user_idx : 사용자 인덱스
 - round_idx : 라운드 인덱스
 
-
+<br>
+<br>
 
 
 
@@ -30,14 +35,14 @@
 | :round_idx | 라운드 인덱스 | INT  | NOT NULL |
 
 
+<br>
+<br>
 
 
-
-## Response
-
+### Response
 
 
-### < Success >
+<b> < Success >
 
 ```json
 {
@@ -47,11 +52,10 @@
 }
 ```
 
+<br>
 
 
-#### ㅤ
-
-### < Fail >
+<b> < Fail >
 
 
 - 데이터 누락
