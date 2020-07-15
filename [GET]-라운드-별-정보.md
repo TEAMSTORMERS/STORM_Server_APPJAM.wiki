@@ -1,15 +1,14 @@
 ## [GET] 라운드 별 정보
 
 
-
+<br>
+<br>
 | 메소드 | 경로             | 설명                |
 | ------ | ---------------- | ------------------- |
 | GET    | round/roundFinalInfo/:project_idx | 최종 라운드 별 정보 |
 
-
-
-
-
+<br>
+<br>
 
 ### Request Query
 
@@ -17,12 +16,11 @@
 | ------------ | -------------------- | ---- | -------- |
 | :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 
-
+<br>
+<br>
 
 ## Response
-
-
-
+<br>
 ### < Success >
 
 ```json
@@ -77,12 +75,16 @@
 + round_purpose: 라운드 목적
 +  round_time: 라운드 소요시간
 + round_participant: 라운드 참여 유저
++ user_name: 참여한 유저 이름
++ user_img: 참여한 유저 이미지
 
 #### ㅤ
 
+<br>
+<br>
 ### < Fail >
 
-
+<br>
 - 데이터 누락 
 
 ```json
