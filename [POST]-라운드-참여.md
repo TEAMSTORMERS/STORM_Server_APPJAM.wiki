@@ -1,9 +1,14 @@
 ## [POST] 라운드 참여
 
+<br>
+<br>
+
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 |  POST  | round/enter | 라운드에 참여할 경우 라운드 참여자 목록에 추가 |
 
+<br>
+<br>
 
 
 ### Request Header
@@ -14,6 +19,8 @@
 }
 ```
 
+<br>
+<br>
 
 
 ### Request Body
@@ -28,11 +35,12 @@
 - user_idx : 사용자 인덱스
 - round_idx : 라운드 인덱스
 
-
+<br>
+<br>
 
 ### Response
 
-< Success >
+<b>< Success >
 
 ```javascript
 {
@@ -42,11 +50,12 @@
 }
 ```
 
+<br>
 
 
-< Fail >
+<b>< Fail >
 
-- 데이터 누락
+1. 데이터 누락
 
 ```javascript
 {
@@ -56,7 +65,7 @@
 }
 ```
 
-- 서버 에러
+2. 서버 에러
 
 ```javascript
 {
