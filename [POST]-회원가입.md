@@ -75,7 +75,7 @@
 {
   "status": 500,
   "success": false,
-  "message": "회원가입 실패"
+  "message": "서버 에러"
 }
 ```
 
