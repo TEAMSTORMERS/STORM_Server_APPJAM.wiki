@@ -34,50 +34,41 @@
     "data": [
         {
             "round_number": 1,
-            "round_purpose": "이번 라운드 목표는 ~에요!",
+            "round_purpose": "1라운드 목표",
             "round_time": 10,
             "round_participant": [
-               { 
-                  "user_name": "조충범",
-                  "user_img": "http://~"
-               },
-               { 
-                  "user_name": "세영",
-                  "user_img": "http://~"
-               },
-               { 
-                  "user_name": "현지",
-                  "user_img": "http://~"
-               }
+                {
+                    "user_name": "test1",
+                    "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/7854158652.png"
+                },
+                {
+                    "user_name": "test2",
+                    "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/487653425895.png"
+                }
             ]
         },
         {
             "round_number": 2,
-            "round_purpose": "이번 라운드 목표는 ~에요!",
-            "round_time": 15,
+            "round_purpose": "2라운드 목표",
+            "round_time": 10,
             "round_participant": [
-               { 
-                  "user_name": "조충범2",
-                  "user_img": "http://~"
-               },
-               { 
-                  "user_name": "세영2",
-                  "user_img": "http://~"
-               },
-               { 
-                  "user_name": "현지2",
-                  "user_img": "http://~"
-               }
+                {
+                    "user_name": "test1",
+                    "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/7854158652.png"
+                },
+                {
+                    "user_name": "test2",
+                    "user_img": "https://sopt-26-server.s3.ap-northeast-2.amazonaws.com/images/487653425895.png"
+                }
             ]
         }
     ]
 }
 ```
-
 + round_number: 라운드 넘버
-+ round_purpose: 라운드 목적
++ round_purpose: 라운드 목표
 +  round_time: 라운드 소요시간
-+ round_participant: 라운드 참여 유저
++ round_participant: 라운드 참여 유저 리스트
 + user_name: 참여한 유저 이름
 + user_img: 참여한 유저 이미지
 
@@ -96,12 +87,6 @@
 {
     "status": 400,
     "success": false,
-    "message": "라운드 별 정보를 가져오는데에 실패했습니다."
+    "message": "필요한 값이 없습니다."
 }
 ```
-
-
-
-### ㅤ
-
-### ㅤ
