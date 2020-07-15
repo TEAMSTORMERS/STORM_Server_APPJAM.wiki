@@ -20,13 +20,6 @@
 - round_idx : 라운드 인덱스
 
 
-### Request Header
-
-```
-{
-    "Content-Type": "application/json"
-}
-```
 
 
 
