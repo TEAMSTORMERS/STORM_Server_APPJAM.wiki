@@ -1,11 +1,15 @@
 ## [GET] 라운드 정보
 
+<br>
+<br>
+
 | 메소드 |       경로       | 설명 |
 | :----: | :--------------: | :--: |
 |  GET   | round/info/:project_idx | 설정한 라운드 정보 출력하기 |
 
 
-
+<br>
+<br>
 
 
 
@@ -17,12 +21,13 @@
 | :project_idx | 해당 프로젝트 인덱스 | INT  | NOT NULL |
 
 
-
+<br>
+<br>
 
 
 ### Response
 
-< Success >
+<b> < Success >
 
 ```javascript
 {
@@ -42,9 +47,9 @@
 * round_purpose : 라운드 목표
 * round_time : 라운드 소요 시간
 
+<br>
 
-
-< Fail >
+<b> < Fail >
 
 - 데이터 누락
 
@@ -56,7 +61,7 @@
 }
 ```
 
-- 서버 에러
+1. 서버 에러
 
 ```javascript
 {
