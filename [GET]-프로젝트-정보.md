@@ -3,6 +3,12 @@
 <br>
 <br>
 
+![프로젝트정보](https://user-images.githubusercontent.com/55133871/87724466-7e1e0400-c7f6-11ea-8742-99a1e3a2fc54.png)
+> project_name과 같은 프로젝트 관련 정보가 필요한 곳에 모두 사용됩니다.
+
+<br>
+<br>
+
 | 메소드 |       경로       | 설명 |
 | :----: | :--------------: | :--: |
 |  GET  | /project/:project_idx | 프로젝트 대기 화면에서 프로젝트 정보 보여주기 |
