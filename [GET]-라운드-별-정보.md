@@ -1,5 +1,9 @@
 ## [GET] 라운드 별 정보
 
+<br>
+<br>
+
+![라운드별](https://user-images.githubusercontent.com/55133871/87727204-7ad94700-c7fb-11ea-9094-20c0e2dbacc1.png)
 
 <br>
 <br>
