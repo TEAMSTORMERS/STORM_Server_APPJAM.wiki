@@ -3,7 +3,7 @@
 <br>
 <br>
 
-![project_status](https://user-images.githubusercontent.com/55133871/87725199-ca1d7880-c7f7-11ea-9791-96e6f342e500.png)
+![라운드참여자목록](https://user-images.githubusercontent.com/55133871/87724608-b6bddd80-c7f6-11ea-89e6-40b12a4a79bd.png)
 
 <br>
 <br>
