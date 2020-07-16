@@ -50,8 +50,10 @@
     "status": 200,
     "success": true,
     "message": "라운드 설정 성공"
+    "data" : 81
 }
 ```
+- data: 생성한 라운드 인덱스 값
 
 <br>
 
