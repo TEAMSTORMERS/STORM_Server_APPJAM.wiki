@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![프로젝트추가](https://user-images.githubusercontent.com/55133871/87723841-5a0df300-c7f5-11ea-8013-0c01644aaa67.png)
+
+<br>
+<br>
+
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 |  POST  | /project | HOST가 새로운 프로젝트를 추가하기 |
