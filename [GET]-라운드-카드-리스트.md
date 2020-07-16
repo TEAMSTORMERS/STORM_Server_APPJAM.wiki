@@ -4,6 +4,12 @@
 <br>
 
 
+![라운드카드리스트](https://user-images.githubusercontent.com/55133871/87725961-2cc34400-c7f9-11ea-94e0-036e682aab5a.png)
+
+<br>
+<br>
+
+
 | 메소드 | 경로                        | 설명                                  |
 | ------ | --------------------------- | ------------------------------------- |
 | GET    | round/cardList/:project_idx/:round_idx | 라운드 카드 리스트 정보들을 가져온다. |
