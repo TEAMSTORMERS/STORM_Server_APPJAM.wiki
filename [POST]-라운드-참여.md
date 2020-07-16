@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![project_status](https://user-images.githubusercontent.com/55133871/87725199-ca1d7880-c7f7-11ea-9791-96e6f342e500.png)
+
+<br>
+<br>
+
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 |  POST  | round/enter | 라운드에 참여할 경우 라운드 참여자 목록에 추가 |
