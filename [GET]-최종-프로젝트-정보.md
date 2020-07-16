@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![최종](https://user-images.githubusercontent.com/55133871/87727013-1f0ebe00-c7fb-11ea-8c48-3ce9a4d3286f.png)
+
+<br>
+<br>
+
 | 메소드 | 경로             | 설명                               |
 | ------ | ---------------- | ---------------------------------- |
 | GET    | project/finalInfo/:project_idx | 프로젝트가 끝난 후 해당 프로젝트의 정보를 출력 |
