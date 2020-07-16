@@ -3,9 +3,15 @@
 <br>
 <br>
 
+![project_status](https://user-images.githubusercontent.com/55133871/87725199-ca1d7880-c7f7-11ea-9791-96e6f342e500.png)
+> 라운드가 시작되면 중간 참여를 방지하기 위해 project_status를 변경하는 API입니다.
+
+<br>
+<br>
+
 | 메소드 |     경로      |                    설명                     |
 | :----: | :-----------: | :-----------------------------------------: |
-|  GET   | /project/status/:project_idx | 해당 유저가 참여한 프로젝트의 목록 보여주기 |
+|  GET   | /project/status/:project_idx | 라운드 시작되면 0이었던 project_status를 1로 변경 |
 
 <br>
 <br>
