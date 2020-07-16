@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![메모추가](https://user-images.githubusercontent.com/55133871/87725787-e5d54e80-c7f8-11ea-9abf-77ed93ea9c7c.png)
+
+<br>
+<br>
+
 | 메소드 | 경로                       | 설명             |
 | ------ | -------------------------- | ---------------- |
 | POST   | /card | 카드를 추가한다. |
