@@ -10,8 +10,8 @@
 #### ⚡프로젝트 진행
 * [[POST] 프로젝트 추가하기 - HOST](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
 * [[GET] 프로젝트 정보](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%95%EB%B3%B4)
-* [[GET] 프로젝트 참여자 목록](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90-%EB%AA%A9%EB%A1%9D)
-* [[DELETE] 프로젝트 나가기](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BDELETE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%82%98%EA%B0%80%EA%B8%B0)
+* ~~[[GET] 프로젝트 참여자 목록](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90-%EB%AA%A9%EB%A1%9D)~~
+* ~~[[DELETE] 프로젝트 나가기](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BDELETE%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%82%98%EA%B0%80%EA%B8%B0)~~
 * [[PUT] 프로젝트 상태 변경](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPUT%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)
 * [[GET] 라운드 카운트 정보 출력 - HOST](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BGET%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%B9%B4%EC%9A%B4%ED%8A%B8-%EC%A0%95%EB%B3%B4-%EC%B6%9C%EB%A0%A5)
 * [[POST] 라운드 설정 - HOST](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%EB%9D%BC%EC%9A%B4%EB%93%9C-%EC%84%A4%EC%A0%95)
