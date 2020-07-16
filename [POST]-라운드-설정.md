@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![라운드설정](https://user-images.githubusercontent.com/55133871/87725576-82e3b780-c7f8-11ea-9468-ee69c48a7ef9.png)
+
+<br>
+<br>
+
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 |  POST  | round/setting | 라운드 목표, 소요 시간 설정하기 |
