@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![상세보기](https://user-images.githubusercontent.com/55133871/87726504-1b2e6c00-c7fa-11ea-95eb-f8732bcededc.png)
+
+<br>
+<br>
+
 | 메소드 | 경로                    | 설명                           |
 | ------ | ----------------------- | ------------------------------ |
 | GET    | /card/memo/:user_idx/:card_idx | 해당 카드의 정보들을 가져온다. |
