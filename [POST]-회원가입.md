@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![회원가입](https://user-images.githubusercontent.com/55133871/87723517-e370f580-c7f4-11ea-800f-139fc027d03e.png)
+
+<br>
+<br>
+
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 |  POST  | /user | OpenAPI를 이용한 회원가입 |
