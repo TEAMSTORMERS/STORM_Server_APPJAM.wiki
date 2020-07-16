@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![라운드참여자목록](https://user-images.githubusercontent.com/55133871/87724608-b6bddd80-c7f6-11ea-89e6-40b12a4a79bd.png)
+
+<br>
+<br>
+
 | 메소드 |       경로       | 설명 |
 | :----: | :--------------: | :--: |
 |  GET  | /project/enter/:project_idx | 프로젝트 대기 화면에서 프로젝트 참여자 목록 보여주기 |
