@@ -3,11 +3,6 @@
 <br>
 <br>
 
-![나가기](https://user-images.githubusercontent.com/55133871/87724800-04d2e100-c7f7-11ea-96fa-90b5b07ccee8.png)
-
-<br>
-<br>
-
 | 메소드 |  경로   | 설명 |
 | :----: | :-----: | :--: |
 | DELETE | /project/:user_idx/:project_idx | 프로젝트 대기 화면에서 나가면 프로젝트 참여 명단에서 해당 유저 삭제하기 |
