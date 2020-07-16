@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![라운드카운트](https://user-images.githubusercontent.com/55133871/87725435-47e18400-c7f8-11ea-8ca8-4d8eab91d1be.png)
+
+<br>
+<br>
+
 | 메소드 |       경로       | 설명 |
 | :----: | :--------------: | :--: |
 |  GET   | /round/count/:project_idx | 라운드 설정 화면에서 몇 라운드인지 라운드 수 정보 출력하기 |
