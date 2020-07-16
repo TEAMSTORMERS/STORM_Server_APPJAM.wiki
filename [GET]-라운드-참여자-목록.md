@@ -3,6 +3,11 @@
 <br>
 <br>
 
+![라운드참여자목록](https://user-images.githubusercontent.com/55133871/87724608-b6bddd80-c7f6-11ea-89e6-40b12a4a79bd.png)
+
+<br>
+<br>
+
 | 메소드 |            경로             | 설명 |
 | :----: | :-------------------------: | :--: |
 |  GET   | round/memberList/:round_idx | 라운드 참여 목록 받아오기 |
