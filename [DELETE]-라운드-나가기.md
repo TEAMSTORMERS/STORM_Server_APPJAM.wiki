@@ -31,19 +31,6 @@
 <br>
 
 
-
-### Request Query
-
-| key        | 설명          | 타입 | 비고     |
-| ---------- | ------------- | ---- | -------- |
-| :user_idx  | 유저 인덱스   | INT  | NOT NULL |
-| :round_idx | 라운드 인덱스 | INT  | NOT NULL |
-
-
-<br>
-<br>
-
-
 ### Response
 
 
