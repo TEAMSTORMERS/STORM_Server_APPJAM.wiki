@@ -15,17 +15,13 @@
 <br>
 <br>
 
-### Request Body
 
-```
-{
-  "user_idx": INT,
-  "round_idx": INT
-}
-```
-- 데이터 타입을 적어두었습니다. 상황에 따라 맞는 값을 보내주시면 됩니다.
-- user_idx : 사용자 인덱스
-- round_idx : 라운드 인덱스
+### Request Query
+
+| key          | 설명                 | 타입 | 비고     |
+| ------------ | -------------------- | ---- | -------- |
+| :user_idx | 유저 인덱스 | INT  | NOT NULL |
+| :round_idx | 해당 라운드 인덱스 | INT  | NOT NULL |
 
 <br>
 <br>
