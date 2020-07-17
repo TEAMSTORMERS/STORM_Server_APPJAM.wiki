@@ -37,6 +37,7 @@
     "message": "최종 정리 뷰 라운드 별 모든 정보 받아오기 성공.",
     "data": [
         {
+            "round_idx": 1,
             "round_number": 1,
             "round_purpose": "1라운드 목표",
             "round_time": 10,
@@ -52,6 +53,7 @@
             ]
         },
         {
+            "round_idx": 1,
             "round_number": 2,
             "round_purpose": "2라운드 목표",
             "round_time": 10,
@@ -69,6 +71,7 @@
     ]
 }
 ```
++ round_idx: 라운드 인덱스
 + round_number: 라운드 넘버
 + round_purpose: 라운드 목표
 +  round_time: 라운드 소요시간
