@@ -1,4 +1,4 @@
-## ⚡BASE_URL⚡ : http://52.79.151.21:3000</h1>
+## ⚡BASE_URL⚡ : http://3.34.179.75:3000</h1>
 
 #### ⚡회원가입 및 로그인
 * [[POST] 회원가입](https://github.com/TEAMSTORMERS/STORM_Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
